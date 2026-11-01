@@ -1,0 +1,110 @@
+[
+ {
+  "date": "2026-11-02",
+  "template": "workflow",
+  "fields": {
+   "industry": "ROOFING",
+   "title": "Missed call on a roof? It texts them back",
+   "steps": [
+    "Call rings while you're on a roof",
+    "Missed call triggers a text",
+    "Text asks what they need help with",
+    "Reply is logged as a new lead",
+    "You call back with the details"
+   ],
+   "before": "Missed calls you only notice at lunch",
+   "after": "Every missed caller gets a text right away"
+  },
+  "caption": "You can't answer the phone halfway up a ladder. A quick text back tells the caller you saw them and asks what they need, so your callback starts with the details instead of phone tag."
+ },
+ {
+  "date": "2026-11-03",
+  "template": "statement",
+  "fields": {
+   "headline": "If you can *write it as steps,* you can automate it.",
+   "sub": "Start by writing down how your office handles one task, start to finish."
+  },
+  "caption": "Most automation starts on paper, not in software. Write out the steps your team already follows for one task. The repeats and the waiting are what a workflow can take over."
+ },
+ {
+  "date": "2026-11-04",
+  "template": "workflow",
+  "fields": {
+   "industry": "DENTAL",
+   "title": "Web inquiries that book their own first visit",
+   "steps": [
+    "Inquiry form sent at 8pm",
+    "Instant text with booking link",
+    "Patient picks a new-patient slot",
+    "Confirmation and directions sent",
+    "Front desk sees it at 8am"
+   ],
+   "before": "Web inquiries waiting for a morning callback",
+   "after": "First visit booked before the office opens"
+  },
+  "caption": "Someone filling in your form at night is still deciding. A booking link by text lets them pick a time while they're still thinking about it. It's scheduling only, and your team reviews every booking in the morning."
+ },
+ {
+  "date": "2026-11-05",
+  "template": "workflow",
+  "fields": {
+   "industry": "HVAC",
+   "title": "Furnace tune-up reminders that book themselves",
+   "steps": [
+    "Fall tune-up due for a customer",
+    "Text with two open time slots",
+    "Reply 1 or 2 to book",
+    "Tech's calendar updates itself",
+    "No reply? One reminder next week"
+   ],
+   "before": "Service list in a spreadsheet nobody opens",
+   "after": "Tune-ups booked before the first cold snap"
+  },
+  "caption": "Past customers already trust you, they just forget the furnace until it stops. One text before the cold weather puts the tune-up on your calendar instead of an emergency on theirs."
+ },
+ {
+  "date": "2026-11-06",
+  "template": "statement",
+  "fields": {
+   "headline": "The best time to ask for a referral is *the day the job's done.*",
+   "sub": "Happy customers say yes while it's fresh, so let the ask go out on its own."
+  },
+  "caption": "Referrals usually come from customers who were just reminded you exist. A short thank-you text after the job, with an easy way to pass your name along, does the remembering for you."
+ },
+ {
+  "date": "2026-11-07",
+  "template": "workflow",
+  "fields": {
+   "industry": "PHYSIO",
+   "title": "Reschedules handled by text, not phone tag",
+   "steps": [
+    "Patient texts to move a visit",
+    "Sees open times with their physio",
+    "Picks a new time by reply",
+    "Old slot reopens on the schedule",
+    "Front desk gets a short summary"
+   ],
+   "before": "Three calls to move one appointment",
+   "after": "Patients reschedule themselves by text"
+  },
+  "caption": "Moving an appointment shouldn't take a round of voicemails. Patients pick a new open slot by text and your front desk just sees the summary. It's scheduling admin only, and your clinicians keep the care plan."
+ },
+ {
+  "date": "2026-11-08",
+  "template": "workflow",
+  "fields": {
+   "industry": "PLUMBING",
+   "title": "The on-my-way text customers wait for",
+   "steps": [
+    "Tech taps 'on my way' in the app",
+    "Customer gets a text with an ETA",
+    "Tech's name and photo included",
+    "Customer can reply with gate codes",
+    "Office stops fielding ETA calls"
+   ],
+   "before": "Customers calling the office for an ETA",
+   "after": "Customers know who's coming and when"
+  },
+  "caption": "Most where's-the-plumber calls are just people trying to plan their morning. One text from the van with the tech's name answers the question before anyone has to ask."
+ }
+]
