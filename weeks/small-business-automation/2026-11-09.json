@@ -1,0 +1,101 @@
+[
+ {
+  "date": "2026-11-09",
+  "template": "statement",
+  "fields": {
+   "headline": "You don't need more software. You need *fewer handoffs.*",
+   "sub": "Look for the moment a task sits waiting for someone to pass it along."
+  },
+  "caption": "Most delays in a small office aren't the work itself. They're the gap between one person finishing and the next person noticing. That gap is the first thing worth automating."
+ },
+ {
+  "date": "2026-11-10",
+  "template": "workflow",
+  "fields": {
+   "industry": "HVAC",
+   "title": "No-heat calls sorted before the tech calls back",
+   "steps": [
+    "Call comes in after hours",
+    "Text asks three quick questions",
+    "Is anyone without heat right now?",
+    "No-heat jobs flagged for on-call",
+    "Others booked for the next morning"
+   ],
+   "before": "Every after-hours call treated as an emergency",
+   "after": "On-call tech sees the urgent jobs first"
+  },
+  "caption": "Not every night call is a cold house. A few quick questions by text separate the no-heat jobs from the ones that can wait for morning, so your on-call tech knows where to go first."
+ },
+ {
+  "date": "2026-11-11",
+  "template": "workflow",
+  "fields": {
+   "industry": "DENTAL",
+   "title": "Insurance details collected before the appointment",
+   "steps": [
+    "Visit booked for next week",
+    "Text with a secure form link",
+    "Patient adds insurance details",
+    "Front desk checks it ahead of time",
+    "Missing info? One reminder text"
+   ],
+   "before": "Insurance cards copied at the front desk",
+   "after": "Details on file before the patient arrives"
+  },
+  "caption": "Check-in goes faster when the paperwork is already done. Patients add their insurance details from their phone, and your front desk reviews it before the day starts. It's admin only, nothing clinical."
+ },
+ {
+  "date": "2026-11-12",
+  "template": "statement",
+  "fields": {
+   "headline": "Automation should *free up your best person,* not replace them.",
+   "sub": "Pick the task that keeps your most experienced person stuck at a desk."
+  },
+  "caption": "In most small businesses, the person who knows the most also answers the most routine questions. Automate those, and they get their time back for the work only they can do."
+ },
+ {
+  "date": "2026-11-13",
+  "template": "workflow",
+  "fields": {
+   "industry": "PLUMBING",
+   "title": "Estimates sent from the truck, not the office",
+   "steps": [
+    "Tech finishes the site visit",
+    "Picks line items on a phone",
+    "Estimate texted to the customer",
+    "Customer approves with one tap",
+    "Job moves to the schedule"
+   ],
+   "before": "Estimates typed up at night from notes",
+   "after": "Customers can approve before the tech leaves"
+  },
+  "caption": "An estimate written that night is one more thing between you and the job. Building it on site from a price list means the customer has it while you're still in the driveway."
+ },
+ {
+  "date": "2026-11-14",
+  "template": "workflow",
+  "fields": {
+   "industry": "ANY SMALL BUSINESS",
+   "title": "New leads from every form land in one list",
+   "steps": [
+    "Lead comes in from web or Facebook",
+    "Saved to one shared lead list",
+    "Owner gets a text with the details",
+    "Lead gets a reply within minutes",
+    "Untouched after a day? Reminder"
+   ],
+   "before": "Leads scattered across email, DMs and voicemail",
+   "after": "Every lead in one place with a next step"
+  },
+  "caption": "Leads get lost when they arrive in five different inboxes. Sending every form and message to one list, with a quick reply and a reminder, makes sure nobody waits on you by accident."
+ },
+ {
+  "date": "2026-11-15",
+  "template": "statement",
+  "fields": {
+   "headline": "Your phone is *the front door.* Make sure someone answers.",
+   "sub": "Start with the calls you miss on job sites and after hours."
+  },
+  "caption": "For most service businesses, the first impression is a ring or a voicemail. Before you automate anything fancy, make sure every caller hears back, even when you can't pick up."
+ }
+]
