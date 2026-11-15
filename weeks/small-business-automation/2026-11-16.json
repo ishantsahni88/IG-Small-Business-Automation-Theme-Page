@@ -1,0 +1,110 @@
+[
+ {
+  "date": "2026-11-16",
+  "template": "workflow",
+  "fields": {
+   "industry": "ROOFING",
+   "title": "Rain-day reschedules sent before the crew leaves",
+   "steps": [
+    "Forecast calls for rain tomorrow",
+    "Owner marks the day as a rain day",
+    "Every customer on it gets a text",
+    "Text offers the next open dates",
+    "Reply books the new date"
+   ],
+   "before": "Owner phones every customer the night before",
+   "after": "One tap moves the whole day"
+  },
+  "caption": "Weather moves your schedule more than anything else. Instead of an evening on the phone, one rain-day switch texts everyone booked that day and lets them pick a new date by reply."
+ },
+ {
+  "date": "2026-11-17",
+  "template": "workflow",
+  "fields": {
+   "industry": "PHYSIO",
+   "title": "Receipts sent the moment a visit is paid",
+   "steps": [
+    "Patient pays at the front desk",
+    "Receipt emailed automatically",
+    "Lists what insurers ask for",
+    "Copy saved to the patient file",
+    "Lost it? Reply for a resend"
+   ],
+   "before": "Receipts reprinted whenever a patient asks",
+   "after": "Every patient has a receipt before leaving"
+  },
+  "caption": "Patients need receipts to claim their visits, and the front desk ends up reprinting them for weeks. Sending one the moment the visit is paid takes that whole task off the desk. Admin only, nothing clinical."
+ },
+ {
+  "date": "2026-11-18",
+  "template": "statement",
+  "fields": {
+   "headline": "Start with *one workflow* that runs every week. Then add the next.",
+   "sub": "A small win you trust beats a big system nobody uses."
+  },
+  "caption": "Trying to automate the whole business at once is how projects stall. Pick one weekly task, get it running reliably, and let that build the confidence for the next one."
+ },
+ {
+  "date": "2026-11-19",
+  "template": "workflow",
+  "fields": {
+   "industry": "HVAC",
+   "title": "Warranty registered the day the unit goes in",
+   "steps": [
+    "Install marked complete in the app",
+    "Tech snaps the serial number plate",
+    "Registration filled from the job",
+    "Customer gets a confirmation text",
+    "Copy saved to the job file"
+   ],
+   "before": "Warranty forms forgotten in the truck",
+   "after": "Every install registered the same day"
+  },
+  "caption": "Warranty registration is easy to forget once the crew moves on. Pulling the details straight from the finished job means it's done before anyone has to remember it."
+ },
+ {
+  "date": "2026-11-20",
+  "template": "workflow",
+  "fields": {
+   "industry": "PLUMBING",
+   "title": "Job photos filed where you can find them",
+   "steps": [
+    "Tech snaps before and after photos",
+    "Photos tagged to the job",
+    "Saved to the customer's record",
+    "After photo added to the invoice",
+    "Pulled up on the next call"
+   ],
+   "before": "Job photos buried in a tech's camera roll",
+   "after": "Every photo filed under the customer"
+  },
+  "caption": "Photos from the job site are useful for months, if you can find them. Filing them under the customer automatically means the next tech sees exactly what was done last time."
+ },
+ {
+  "date": "2026-11-21",
+  "template": "statement",
+  "fields": {
+   "headline": "Your follow-up shouldn't *depend on your memory.*",
+   "sub": "If a task needs a reminder, it's a task a system can send."
+  },
+  "caption": "Busy owners don't forget follow-ups because they don't care. They forget because the day fills up. Anything that relies on someone remembering is a good place to start automating."
+ },
+ {
+  "date": "2026-11-22",
+  "template": "workflow",
+  "fields": {
+   "industry": "DENTAL",
+   "title": "Family visits booked back to back by text",
+   "steps": [
+    "Parent texts to book for the kids",
+    "Sees back-to-back open slots",
+    "Picks a block by reply",
+    "Each visit gets a confirmation",
+    "One reminder the day before"
+   ],
+   "before": "Three calls to book three kids",
+   "after": "One text thread books the whole family"
+  },
+  "caption": "Booking a whole family is a juggling act on the phone. Showing parents back-to-back openings by text lets them grab a block in one reply. Scheduling only, nothing clinical."
+ }
+]
