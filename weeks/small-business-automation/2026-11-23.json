@@ -1,0 +1,110 @@
+[
+ {
+  "date": "2026-11-23",
+  "template": "workflow",
+  "fields": {
+   "industry": "PHYSIO",
+   "title": "Patients told by text when you're running late",
+   "steps": [
+    "Front desk flags a delay",
+    "Next patients get a text",
+    "Text shows the new start time",
+    "Reply to keep it or move it",
+    "Waiting room stays calm"
+   ],
+   "before": "Patients waiting with no idea how long",
+   "after": "Patients arrive when you're actually ready"
+  },
+  "caption": "A clinic running behind is normal. A full waiting room with no update is what frustrates people. One flag at the front desk texts the next patients a new start time. Admin only, nothing clinical."
+ },
+ {
+  "date": "2026-11-24",
+  "template": "statement",
+  "fields": {
+   "headline": "If your team asks *the same question twice,* write the answer down once.",
+   "sub": "A written step is the first step a system can take over."
+  },
+  "caption": "Every automation starts as a written process. The questions your team keeps asking are a map of what's still living in someone's head."
+ },
+ {
+  "date": "2026-11-25",
+  "template": "workflow",
+  "fields": {
+   "industry": "ROOFING",
+   "title": "Inspection reports sent the same afternoon",
+   "steps": [
+    "Inspector finishes the roof walk",
+    "Photos and notes go in the app",
+    "Report built from a template",
+    "Homeowner gets it by email",
+    "Quote link sits at the bottom"
+   ],
+   "before": "Reports typed up at night, days later",
+   "after": "Homeowner has the report the same day"
+  },
+  "caption": "The homeowner is most interested right after the inspection. Building the report from the photos and notes taken on the roof gets it to them while they're still deciding."
+ },
+ {
+  "date": "2026-11-26",
+  "template": "workflow",
+  "fields": {
+   "industry": "PLUMBING",
+   "title": "Parts ordered the moment a tech needs them",
+   "steps": [
+    "Tech marks a part as needed",
+    "Supplier order drafted for you",
+    "Office approves with one tap",
+    "Customer texted when it arrives",
+    "Return visit booked by reply"
+   ],
+   "before": "Part requests scribbled on a job sheet",
+   "after": "Every part request reaches the office"
+  },
+  "caption": "A part noted on paper can sit in the truck for days. Logging it on the job drafts the order, tells the customer when it's in, and books the return visit."
+ },
+ {
+  "date": "2026-11-27",
+  "template": "statement",
+  "fields": {
+   "headline": "Don't automate *a messy process.* Clean it up first.",
+   "sub": "Write the steps down, cut the pointless ones, then build."
+  },
+  "caption": "Automation makes a process faster, including the broken parts. Mapping the steps on paper first saves you from building the mess into a system."
+ },
+ {
+  "date": "2026-11-28",
+  "template": "workflow",
+  "fields": {
+   "industry": "HVAC",
+   "title": "Maintenance plans renewed before they lapse",
+   "steps": [
+    "Plan end date saved at signup",
+    "Reminder text before it ends",
+    "Renewal link with the plan terms",
+    "Customer renews with one tap",
+    "Next tune-up booked by reply"
+   ],
+   "before": "Plans lapse because nobody noticed",
+   "after": "Members renew before the plan runs out"
+  },
+  "caption": "Maintenance plan customers are your steadiest work, and most lapses happen because nobody reminded them. A renewal text before the end date keeps them on the books."
+ },
+ {
+  "date": "2026-11-29",
+  "template": "workflow",
+  "fields": {
+   "industry": "ANY SMALL BUSINESS",
+   "title": "Every new review gets a reply that day",
+   "steps": [
+    "New review lands on your profile",
+    "Owner gets a text with it",
+    "Draft reply written for you",
+    "Owner edits and approves",
+    "Reply posted under the review"
+   ],
+   "before": "Reviews sit unanswered for weeks",
+   "after": "Every review answered the same day"
+  },
+  "caption": "Future customers read your replies as closely as the reviews. A draft waiting in your texts turns answering into a quick edit instead of a chore you put off."
+ }
+]

@@ -1,6 +1,6 @@
 {
  "id": "ep006-invoice-reminder-texts",
- "date": "2026-11-20",
+ "date": "2026-12-04",
  "hook": "Stop chasing invoices by phone. Watch this text get you paid.",
  "formula": "Negative Command",
  "keyword": "PAID",

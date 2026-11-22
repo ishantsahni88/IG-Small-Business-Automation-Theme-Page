@@ -1,6 +1,6 @@
 {
  "id": "ep004-roofing-storm-photos",
- "date": "2026-11-16",
+ "date": "2026-11-30",
  "hook": "Stop driving to every storm call. Let the photo decide who's first.",
  "formula": "Negative Command",
  "keyword": "STORM",
