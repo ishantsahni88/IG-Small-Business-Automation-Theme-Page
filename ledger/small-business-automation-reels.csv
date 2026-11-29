@@ -1,7 +1,7 @@
 id,date,hook,status,metricool_id
-ep001-missed-9pm-call,2026-11-23,You miss the 9pm call. Watch who answers it instead.,ready,
-ep002-hvac-quotes-overnight,2026-11-25,Stop calling quotes back tomorrow. Watch this instead.,ready,
-ep003-dental-no-shows,2026-11-27,No-shows cost you a chair. Watch this fix tomorrow's.,ready,
 ep004-roofing-storm-photos,2026-11-30,Stop driving to every storm call. Let the photo decide who's first.,ready,
 ep005-physio-rebook-text,2026-12-02,Stop phoning patients to rebook. Watch one text fill the gap.,ready,
 ep006-invoice-reminder-texts,2026-12-04,Stop chasing invoices by phone. Watch this text get you paid.,ready,
+ep001-missed-9pm-call,2026-12-07,You miss the 9pm call. Watch who answers it instead.,ready,
+ep002-hvac-quotes-overnight,2026-12-09,Stop calling quotes back tomorrow. Watch this instead.,ready,
+ep003-dental-no-shows,2026-12-11,No-shows cost you a chair. Watch this fix tomorrow's.,ready,

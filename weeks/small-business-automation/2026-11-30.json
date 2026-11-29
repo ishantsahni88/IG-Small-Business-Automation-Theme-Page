@@ -1,0 +1,101 @@
+[
+ {
+  "date": "2026-11-30",
+  "template": "statement",
+  "fields": {
+   "headline": "The job isn't done when the work is. It's done *when it's paid.*",
+   "sub": "Build the follow-up into the job, not into your evenings."
+  },
+  "caption": "Most owners track the work closely and the payment loosely. Treat sending and chasing the invoice as the last step of the job, and give that step a system."
+ },
+ {
+  "date": "2026-12-01",
+  "template": "workflow",
+  "fields": {
+   "industry": "DENTAL",
+   "title": "Cancellations filled from a short-notice list",
+   "steps": [
+    "Patient cancels tomorrow's slot",
+    "Short-notice list gets a text",
+    "First reply claims the opening",
+    "Booking updated in the schedule",
+    "Everyone else told it's filled"
+   ],
+   "before": "Front desk phoning down a list",
+   "after": "Open slot offered in one text"
+  },
+  "caption": "A last-minute cancellation usually means a gap or a string of phone calls. Texting patients who asked for an earlier visit lets the first reply take the slot. Scheduling only."
+ },
+ {
+  "date": "2026-12-02",
+  "template": "workflow",
+  "fields": {
+   "industry": "ROOFING",
+   "title": "Material deliveries confirmed with the homeowner",
+   "steps": [
+    "Supplier sets the delivery day",
+    "Homeowner texted the day before",
+    "Text asks where to drop it",
+    "Reply saved to the job file",
+    "Crew sees the note on site"
+   ],
+   "before": "Shingles left blocking the driveway",
+   "after": "Materials land where the homeowner wants"
+  },
+  "caption": "A pallet in the wrong spot starts the job on a bad note. One text before delivery asks the homeowner where it should go and puts the answer in front of the crew."
+ },
+ {
+  "date": "2026-12-03",
+  "template": "statement",
+  "fields": {
+   "headline": "Your slowest process is usually *the one nobody owns.*",
+   "sub": "Give every handoff a name before you give it a tool."
+  },
+  "caption": "Tasks that belong to everyone tend to get done by no one. Deciding who owns each step is the work that makes an automation stick."
+ },
+ {
+  "date": "2026-12-04",
+  "template": "workflow",
+  "fields": {
+   "industry": "PHYSIO",
+   "title": "Home exercise sheets sent after each visit",
+   "steps": [
+    "Physio picks the sheet in notes",
+    "Visit is marked complete",
+    "Patient gets the sheet by email",
+    "Copy saved to their file",
+    "Next visit reminder follows"
+   ],
+   "before": "Paper handouts lost on the way home",
+   "after": "Patients find the sheet in their inbox"
+  },
+  "caption": "The physio still chooses what the patient gets. The system only does the delivery, so the handout the physio picked is in the patient's inbox before they reach the car."
+ },
+ {
+  "date": "2026-12-05",
+  "template": "workflow",
+  "fields": {
+   "industry": "HVAC",
+   "title": "Filter change reminders sent to every customer",
+   "steps": [
+    "Install date saved with the job",
+    "Reminder text on the schedule",
+    "Text lists the filter size",
+    "Reply to order or book a visit",
+    "Office sees every reply"
+   ],
+   "before": "Customers forget until the system struggles",
+   "after": "Customers reminded with the right size"
+  },
+  "caption": "Customers rarely remember their filter size or when they last changed it. A reminder that carries both details turns a forgotten chore into a quick reply to your office."
+ },
+ {
+  "date": "2026-12-06",
+  "template": "statement",
+  "fields": {
+   "headline": "Before you buy a tool, *time the task by hand.*",
+   "sub": "You can't tell what's worth automating until you know what it takes."
+  },
+  "caption": "Write down how long a task takes and how often it comes up. That simple log tells you where to start better than any software demo."
+ }
+]

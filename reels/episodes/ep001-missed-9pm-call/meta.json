@@ -1,6 +1,6 @@
 {
  "id": "ep001-missed-9pm-call",
- "date": "2026-11-23",
+ "date": "2026-12-07",
  "hook": "You miss the 9pm call. Watch who answers it instead.",
  "formula": "Cold Open Demo",
  "keyword": "CALLS",
