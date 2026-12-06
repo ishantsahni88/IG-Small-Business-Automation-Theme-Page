@@ -1,0 +1,110 @@
+[
+ {
+  "date": "2026-12-07",
+  "template": "workflow",
+  "fields": {
+   "industry": "PLUMBING",
+   "title": "Gate codes and access notes sent to the tech",
+   "steps": [
+    "Customer books the job online",
+    "Form asks how to get in",
+    "Notes saved to the job",
+    "Tech gets address and notes",
+    "No call needed from the curb"
+   ],
+   "before": "Tech calling the customer from the curb",
+   "after": "Tech arrives knowing how to get in"
+  },
+  "caption": "Locked gates, side doors and buzzer codes eat time at the start of a job. Asking once at booking and putting the answer in front of the tech means the visit starts when the truck parks."
+ },
+ {
+  "date": "2026-12-08",
+  "template": "workflow",
+  "fields": {
+   "industry": "ANY SMALL BUSINESS",
+   "title": "Holiday hours shared with customers before you close",
+   "steps": [
+    "Owner sets the holiday hours",
+    "Website and profile updated",
+    "Auto-reply mentions the closure",
+    "Booked customers get a text",
+    "Urgent line listed for emergencies"
+   ],
+   "before": "Customers calling a closed office",
+   "after": "Customers know your hours before they call"
+  },
+  "caption": "Holiday closures confuse customers when the hours only live on a sign at the door. Set them once and let every channel say the same thing, including where to go if something can't wait."
+ },
+ {
+  "date": "2026-12-09",
+  "template": "statement",
+  "fields": {
+   "headline": "Write down *what your best person does* before you automate it.",
+   "sub": "The process in their head is the one worth building."
+  },
+  "caption": "Your best employee already has a system, it just isn't written anywhere. Sit with them for one task, write the steps down, and you have the blueprint for your first workflow."
+ },
+ {
+  "date": "2026-12-10",
+  "template": "workflow",
+  "fields": {
+   "industry": "DENTAL",
+   "title": "Appointment confirmations collected by text two days ahead",
+   "steps": [
+    "Visit is two days away",
+    "Patient gets a confirm text",
+    "Reply C confirms the slot",
+    "No reply flags the front desk",
+    "Desk calls only the unconfirmed"
+   ],
+   "before": "Front desk phoning every patient",
+   "after": "Calls only to patients who didn't reply"
+  },
+  "caption": "Confirmation calls can fill a front desk's morning. A text handles the patients who reply, and the team spends its phone time on the few who don't. Scheduling only."
+ },
+ {
+  "date": "2026-12-11",
+  "template": "workflow",
+  "fields": {
+   "industry": "ROOFING",
+   "title": "Crew arrival window texted the night before",
+   "steps": [
+    "Job confirmed on the schedule",
+    "Text goes out the night before",
+    "Message gives the arrival window",
+    "Asks to clear the driveway",
+    "Questions answered before 7am"
+   ],
+   "before": "Crew waiting for cars to move",
+   "after": "Driveway clear when the crew pulls up"
+  },
+  "caption": "The first half hour of a roofing day often goes to things the homeowner didn't know about. One text the night before sets the arrival window and asks for a clear driveway."
+ },
+ {
+  "date": "2026-12-12",
+  "template": "statement",
+  "fields": {
+   "headline": "Every automation should still have *a person to call.*",
+   "sub": "Let the system handle the routine and your team handle the exceptions."
+  },
+  "caption": "Customers don't mind a text or a form when things are simple. When something goes sideways, they need a name and a number, so build that path in from the start."
+ },
+ {
+  "date": "2026-12-13",
+  "template": "workflow",
+  "fields": {
+   "industry": "PHYSIO",
+   "title": "Year-end booking reminders sent to recent patients",
+   "steps": [
+    "List of patients seen this year",
+    "December reminder text goes out",
+    "Link shows open time slots",
+    "Patient picks a time",
+    "Booking lands in the schedule"
+   ],
+   "before": "Patients remember their benefits in January",
+   "after": "Patients book before the year ends"
+  },
+  "caption": "Many patients only think about their workplace benefits once the year has turned. A short reminder in December with a booking link lets them decide while there's still time. Scheduling only."
+ }
+]
