@@ -1,0 +1,110 @@
+[
+ {
+  "date": "2026-12-14",
+  "template": "workflow",
+  "fields": {
+   "industry": "HVAC",
+   "title": "Unit label photo collected before the service visit",
+   "steps": [
+    "Customer books a repair",
+    "Form asks for a label photo",
+    "Photo attached to the job",
+    "Tech checks model and serial",
+    "Likely parts loaded first"
+   ],
+   "before": "Tech discovers the wrong part on site",
+   "after": "Tech knows the unit before arriving"
+  },
+  "caption": "The model and serial number decide which parts the visit needs. A photo of the unit label at booking lets the tech look it up before the truck leaves."
+ },
+ {
+  "date": "2026-12-15",
+  "template": "statement",
+  "fields": {
+   "headline": "Check your automations *once a week,* like you check the truck.",
+   "sub": "A five-minute review catches the step that quietly stopped working."
+  },
+  "caption": "Workflows break quietly: a form field changes, a login expires, a text stops sending. Put a short weekly check on the calendar and you find out before a customer does."
+ },
+ {
+  "date": "2026-12-16",
+  "template": "workflow",
+  "fields": {
+   "industry": "PLUMBING",
+   "title": "Water heater age logged for future check-ins",
+   "steps": [
+    "Tech notes the heater's age",
+    "Saved to the customer record",
+    "Reminder set for a check-in",
+    "Customer gets a short text",
+    "Visit booked from the reply"
+   ],
+   "before": "Old heaters forgotten until they leak",
+   "after": "Customers hear from you first"
+  },
+  "caption": "Your techs already see every water heater they walk past. Logging its age once turns that into a reminder, so the customer hears from you before they start searching for a plumber."
+ },
+ {
+  "date": "2026-12-17",
+  "template": "workflow",
+  "fields": {
+   "industry": "DENTAL",
+   "title": "New patient welcome text with parking and directions",
+   "steps": [
+    "New patient books a visit",
+    "Welcome text goes out",
+    "Address and parking included",
+    "Lists what to bring",
+    "Forms link in the same text"
+   ],
+   "before": "New patients calling to ask directions",
+   "after": "Patients arrive knowing where to go"
+  },
+  "caption": "First visits start with the same questions: where do I park, which door, what do I bring. One welcome text answers them before the front desk phone rings. Scheduling and admin only."
+ },
+ {
+  "date": "2026-12-18",
+  "template": "statement",
+  "fields": {
+   "headline": "Your quiet month is *the best time to build.*",
+   "sub": "Set the workflow up now so it's running before the busy season."
+  },
+  "caption": "When the phone is ringing nonstop, nobody has time to set anything up. Use the slower weeks to map one process and get it running while there's room to test it."
+ },
+ {
+  "date": "2026-12-19",
+  "template": "workflow",
+  "fields": {
+   "industry": "ROOFING",
+   "title": "Warranty papers sent when the final invoice is paid",
+   "steps": [
+    "Final payment comes in",
+    "Warranty papers attached",
+    "Email goes to the homeowner",
+    "Copy saved to the job file",
+    "Easy to resend if asked"
+   ],
+   "before": "Homeowner calling years later for paperwork",
+   "after": "Warranty in their inbox the day it's paid"
+  },
+  "caption": "Warranty paperwork tends to sit in a folder until someone asks for it. Sending it automatically with the paid invoice gives the homeowner a copy and gives you a record of when it went out."
+ },
+ {
+  "date": "2026-12-20",
+  "template": "workflow",
+  "fields": {
+   "industry": "ANY SMALL BUSINESS",
+   "title": "Thank-you text with your number after the first job",
+   "steps": [
+    "First job marked complete",
+    "Thank-you text goes out",
+    "Includes your direct number",
+    "Contact card attached",
+    "Next booking is one tap away"
+   ],
+   "before": "Customers searching for your number next time",
+   "after": "Your number already saved in their phone"
+  },
+  "caption": "A new customer who can't find your number calls whoever shows up first in search. A thank-you text with a contact card puts you in their phone the day the job is done."
+ }
+]
