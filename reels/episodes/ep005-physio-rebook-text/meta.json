@@ -1,6 +1,6 @@
 {
  "id": "ep005-physio-rebook-text",
- "date": "2026-12-16",
+ "date": "2026-12-30",
  "hook": "Stop phoning patients to rebook. Watch one text fill the gap.",
  "formula": "Negative Command",
  "keyword": "REBOOK",

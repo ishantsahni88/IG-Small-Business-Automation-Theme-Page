@@ -1,0 +1,101 @@
+[
+ {
+  "date": "2026-12-21",
+  "template": "statement",
+  "fields": {
+   "headline": "A workflow nobody understands is *a workflow nobody fixes.*",
+   "sub": "Write one page on how it works so anyone on the team can check it."
+  },
+  "caption": "The person who set up the automation won't always be around when it breaks. A short page listing what triggers it, what it sends and where it saves means someone else can spot the problem."
+ },
+ {
+  "date": "2026-12-22",
+  "template": "workflow",
+  "fields": {
+   "industry": "HVAC",
+   "title": "Past service notes sent to the tech before arrival",
+   "steps": [
+    "Repeat customer books a visit",
+    "Past jobs pulled from records",
+    "Notes and photos bundled",
+    "Sent to the tech's phone",
+    "Tech arrives knowing the history"
+   ],
+   "before": "Tech asks what was done last time",
+   "after": "Tech already knows the unit's history"
+  },
+  "caption": "Repeat customers expect you to remember their system. Sending the last visit's notes and photos to the tech before the call means nobody has to start from scratch at the door."
+ },
+ {
+  "date": "2026-12-23",
+  "template": "workflow",
+  "fields": {
+   "industry": "PLUMBING",
+   "title": "Camera inspection video shared with the customer same day",
+   "steps": [
+    "Tech finishes the camera run",
+    "Clip uploaded from the truck",
+    "Link texted to the customer",
+    "Quote attached to the video",
+    "Customer approves from the link"
+   ],
+   "before": "Customer can't picture the problem in the pipe",
+   "after": "Customer sees the problem before approving"
+  },
+  "caption": "A sewer line repair is hard to say yes to when the customer can't see it. Sending the inspection clip with the quote lets them look at the problem themselves and decide without another visit."
+ },
+ {
+  "date": "2026-12-24",
+  "template": "statement",
+  "fields": {
+   "headline": "Automate the handoff, *keep the handshake.*",
+   "sub": "Let the system move the paperwork so you have time for the customer."
+  },
+  "caption": "Customers remember the person who showed up and explained the job. Automation is for the forms, reminders and files around that visit, not for the conversation itself."
+ },
+ {
+  "date": "2026-12-25",
+  "template": "workflow",
+  "fields": {
+   "industry": "PHYSIO",
+   "title": "Short feedback form sent the evening after a visit",
+   "steps": [
+    "Visit marked complete",
+    "Short feedback form goes out",
+    "Answers saved to the record",
+    "Front desk sees any concerns",
+    "Clinic follows up by phone"
+   ],
+   "before": "Feedback only heard when a patient leaves",
+   "after": "Front desk hears it the same day"
+  },
+  "caption": "Most patients won't mention a booking or billing frustration at the desk. A short form the same evening gives them an easy way to say it, and gives the front desk a chance to follow up. Scheduling and admin only."
+ },
+ {
+  "date": "2026-12-26",
+  "template": "workflow",
+  "fields": {
+   "industry": "ROOFING",
+   "title": "Permit status updates texted to the homeowner",
+   "steps": [
+    "Permit application submitted",
+    "Homeowner gets a status text",
+    "Approval logged on the job",
+    "Start date confirmed by text",
+    "Crew schedule updated"
+   ],
+   "before": "Homeowners calling to ask about the permit",
+   "after": "Homeowners know where the permit stands"
+  },
+  "caption": "Waiting on a permit feels like nothing is happening from the homeowner's side. A text when it's filed and another when it's approved answers the question before they call the office."
+ },
+ {
+  "date": "2026-12-27",
+  "template": "statement",
+  "fields": {
+   "headline": "Pick *one task you'll stop doing by hand* next year.",
+   "sub": "Write it down now and map the steps in the first week of January."
+  },
+  "caption": "Big automation plans tend to stall. One task, written down with every step it takes today, is enough to build the first workflow when the new year starts."
+ }
+]
