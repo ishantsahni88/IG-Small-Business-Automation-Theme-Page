@@ -1,6 +1,6 @@
 {
  "id": "ep002-hvac-quotes-overnight",
- "date": "2026-12-23",
+ "date": "2027-01-06",
  "hook": "Stop calling quotes back tomorrow. Watch this instead.",
  "formula": "Negative Command",
  "keyword": "QUOTE",

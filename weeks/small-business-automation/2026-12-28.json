@@ -1,0 +1,101 @@
+[
+ {
+  "date": "2026-12-28",
+  "template": "statement",
+  "fields": {
+   "headline": "List *every place a lead can reach you* before you automate.",
+   "sub": "Phone, web form, texts and DMs should all end up in one list."
+  },
+  "caption": "Most small businesses take inquiries in more places than they realize. Writing every one down is the first step, because a workflow can only catch the leads you know about."
+ },
+ {
+  "date": "2026-12-29",
+  "template": "workflow",
+  "fields": {
+   "industry": "DENTAL",
+   "title": "Unused benefits reminder sent before the plan resets",
+   "steps": [
+    "Patients with open plans listed",
+    "Reminder text goes out",
+    "Patient picks a time by link",
+    "Booking lands in the schedule",
+    "Front desk confirms the slot"
+   ],
+   "before": "Patients remember their benefits after they reset",
+   "after": "Patients book before their plan year ends"
+  },
+  "caption": "Many patients forget they still have coverage left until it's gone. One reminder with a booking link gives them a simple way to use it, and the front desk only has to confirm. Scheduling and admin only."
+ },
+ {
+  "date": "2026-12-30",
+  "template": "workflow",
+  "fields": {
+   "industry": "ANY SMALL BUSINESS",
+   "title": "Holiday voicemails sorted before you reopen",
+   "steps": [
+    "Voicemails transcribed on arrival",
+    "Each one tagged by request",
+    "Urgent ones flagged to on-call",
+    "Callback list sorted by priority",
+    "Team calls back on day one"
+   ],
+   "before": "Team replays every voicemail on day one",
+   "after": "Team opens a sorted callback list"
+  },
+  "caption": "Coming back from a holiday closure usually means a full voicemail box. Transcribing and tagging each message as it lands turns the first morning into a list to work through instead of an hour of listening."
+ },
+ {
+  "date": "2026-12-31",
+  "template": "statement",
+  "fields": {
+   "headline": "Don't start the year *with a new tool.* Start with a list.",
+   "sub": "Write down the tasks that ate your time this year and pick the first one."
+  },
+  "caption": "A new app won't fix a task nobody has written down. The list of what took your time this year is the real starting point, and the tool comes after."
+ },
+ {
+  "date": "2027-01-01",
+  "template": "workflow",
+  "fields": {
+   "industry": "HVAC",
+   "title": "Replacement quote sent with photos of the old unit",
+   "steps": [
+    "Tech photographs the old unit",
+    "Photos added to the quote",
+    "Quote emailed from the van",
+    "Customer reviews it at home",
+    "Office follows up two days later"
+   ],
+   "before": "Customer has to remember what the tech said",
+   "after": "Customer sees the unit and quote together"
+  },
+  "caption": "A replacement is a big decision, and it rarely gets made while the tech is standing there. Sending the photos with the quote lets the customer look again at home and talk it over before the office calls."
+ },
+ {
+  "date": "2027-01-02",
+  "template": "workflow",
+  "fields": {
+   "industry": "PLUMBING",
+   "title": "Frozen pipe calls get a photo request first",
+   "steps": [
+    "Customer calls about no water",
+    "Text asks for photos and address",
+    "Shut-off valve guide sent",
+    "Job added to the dispatch board",
+    "Tech texts an arrival window"
+   ],
+   "before": "Dispatcher gathers every detail by phone",
+   "after": "Dispatcher sees photos before calling back"
+  },
+  "caption": "Cold snaps bring a wave of no-water calls at once. A quick text asking for photos and the address lets dispatch sort the jobs, and the shut-off guide gives the customer something to do while they wait."
+ },
+ {
+  "date": "2027-01-03",
+  "template": "statement",
+  "fields": {
+   "headline": "Ask *how they heard about you* on every booking this year.",
+   "sub": "One question on the booking form shows where your work comes from."
+  },
+  "caption": "Most owners guess where their jobs come from. Adding one required question to every booking turns that guess into a list you can look at in a few months."
+ }
+]
